@@ -1,13 +1,13 @@
 # 90-Day Networking Mastery
 
-![Day](https://img.shields.io/badge/Day-3%2F90-blue) ![Progress](https://img.shields.io/badge/Progress-3.3%25-brightgreen) ![Streak](https://img.shields.io/badge/Streak-3%20days-orange) ![Status](https://img.shields.io/badge/Status-Day%203%20Done-success)
+![Day](https://img.shields.io/badge/Day-4%2F90-blue) ![Progress](https://img.shields.io/badge/Progress-4.4%25-brightgreen) ![Streak](https://img.shields.io/badge/Streak-4%20days-orange) ![Status](https://img.shields.io/badge/Status-Day%204%20Done-success)
 
 > **90 days of networking fundamentals to mastery — daily progress, labs and notes.**
 > By **Rithick Roshan R.**
 
 A structured, public 90-day challenge to build deep, practical networking expertise — one focused day at a time, with hands-on labs, diagrams, quizzes and written notes for every topic.
 
-**Progress: Day 3 / 90 · 3.3% complete · Current Streak: 3 days**
+**Progress: Day 4 / 90 · 4.4% complete · Current Streak: 4 days**
 
 📊 **Tracking sheet:** [90-Day Networking Mastery Tracker](https://docs.google.com/spreadsheets/d/1qXLDsG3n33akSagkuQlYXMuD01EeykJD8iTglLpYLdg/edit)
 
@@ -49,8 +49,9 @@ A structured, public 90-day challenge to build deep, practical networking expert
 | 1 | 26/12/2026 | Phase 1 — Foundations | Networking Fundamentals | [Day 01](posts/day-01-networking-fundamentals.md) | ✅ Done |
 | 2 | 27/12/2026 | Phase 1 — Foundations | OSI Model | [Day 02](posts/day-02-osi-model.md) | ✅ Done |
 | 3 | 28/12/2026 | Phase 1 — Foundations | TCP/IP Model | [Day 03](posts/day-03-tcp-ip-model.md) | ✅ Done |
+| 4 | 29/12/2026 | Phase 1 — Foundations | MAC Address & Ethernet | [Day 04](posts/day-04-mac-address-ethernet.md) | ✅ Done |
 
-**Overall progress: 3 / 90 days (3.3%) · Streak: 3 days**
+**Overall progress: 4 / 90 days (4.4%) · Streak: 4 days**
 
 ---
 
